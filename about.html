@@ -17,9 +17,9 @@
     <meta property="og:title" content="Über uns – LateHub Köln">
     <meta property="og:description" content="Über LateHub: Verkaufsautomaten mit EC-Zahlung und Altersverifikation für Clubs, Bars, Hotels und Gastronomie in Köln. Gegründet von Lennart Boy und Lukas Gatzen.">
     <meta property="og:url" content="https://latehub.de/about.html">
-    <meta property="og:image" content="https://latehub.de/images/og-image.png">
+    <meta property="og:image" content="https://latehub.de/images/og-square.png">
     <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:image:height" content="1200">
     <meta property="og:image:alt" content="LateHub Logo">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:locale" content="de_DE">
@@ -160,11 +160,11 @@
             padding: 10px 15px;
             display: block;
         }
-        #header .navbar-default .navbar-brand img {
+        #header .navbar-default .navbar-brand .brand-logo {
             display: block;
             height: 44px;
-            max-height: none;
-            width: auto;
+            width: 71px;
+            background: url("images/logo-nav.png") center / contain no-repeat;
         }
         /* Menü-Knopf (Handy): Striche einfarbig, in allen Zuständen */
         #header .navbar-default .navbar-toggle {
@@ -248,8 +248,9 @@
             #header .navbar-default .navbar-brand {
                 padding: 12px 15px;
             }
-            #header .navbar-default .navbar-brand img {
+            #header .navbar-default .navbar-brand .brand-logo {
                 height: 56px;
+                width: 90px;
             }
             #header .navbar-default .navbar-collapse {
                 padding-right: 0;
@@ -704,7 +705,7 @@
                                 <span class="icon-bar"></span>
                                 <span class="icon-bar"></span>
                             </button>
-                            <a class="navbar-brand" href="index.html"><img src="images/logo-nav.png" alt="LateHub" decoding="async"></a>
+                            <a class="navbar-brand" href="index.html"><span class="brand-logo" role="img" aria-label="LateHub"></span></a>
                         </div>
 
                         <div class="collapse navbar-collapse" id="top-navigation-bar">
