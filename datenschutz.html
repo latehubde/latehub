@@ -406,49 +406,114 @@
             }
         }
 
-        /* ===== Footer (hellgrau, klein) ===== */
-        #footer {
-            background: var(--bg-light) !important;
-            color: var(--grey);
-            border-top: 1px solid var(--line);
-        }
-        #footer h4 {
+        /* ===== Footer ===== */
+        .site-footer {
+            background: #f5f5f7;
+            border-top: 1px solid #d2d2d7;
+            color: #6e6e73;
             font-family: var(--font);
+            padding: 56px 0 28px;
+        }
+        .site-footer .sf-top {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 36px 24px;
+        }
+        .site-footer .sf-brand {
+            grid-column: 1 / -1;
+        }
+        @media (min-width: 768px) {
+            .site-footer {
+                padding: 72px 0 32px;
+            }
+            .site-footer .sf-top {
+                grid-template-columns: 2fr 1fr 1fr;
+                gap: 48px;
+            }
+            .site-footer .sf-brand {
+                grid-column: auto;
+            }
+        }
+        .site-footer .sf-name {
+            font-family: var(--font);
+            font-size: 19px;
             font-weight: 600;
-            font-size: 12px;
-            text-transform: none;
-            letter-spacing: 0;
-            color: var(--ink) !important;
+            letter-spacing: -0.015em;
+            color: #1d1d1f !important;
+            text-decoration: none !important;
         }
-        #footer a {
+        .site-footer .sf-brand p {
             font-family: var(--font);
-            font-size: 12px;
-            color: #424245 !important;
+            font-size: 14px;
+            line-height: 1.55;
+            color: #6e6e73;
+            max-width: 340px;
+            margin: 10px 0 20px;
         }
-        #footer a:hover {
-            color: #000000 !important;
+        .site-footer .sf-social {
+            display: flex;
+            gap: 10px;
+        }
+        .site-footer .sf-social a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: #ffffff;
+            border: 1px solid #d2d2d7;
+            color: #424245 !important;
+            font-size: 17px;
+            line-height: 1;
+            text-decoration: none !important;
+            transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+        }
+        .site-footer .sf-social a:hover,
+        .site-footer .sf-social a:focus {
+            background: #1d1d1f;
+            border-color: #1d1d1f;
+            color: #ffffff !important;
+        }
+        .site-footer .sf-col h4 {
+            font-family: var(--font);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0;
+            text-transform: none;
+            color: #1d1d1f;
+            margin: 4px 0 16px;
+        }
+        .site-footer .sf-col ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .site-footer .sf-col li {
+            margin: 0 0 11px;
+        }
+        .site-footer .sf-col a {
+            font-family: var(--font);
+            font-size: 14px;
+            color: #424245 !important;
+            text-decoration: none;
+        }
+        .site-footer .sf-col a:hover,
+        .site-footer .sf-col a:focus {
+            color: #1d1d1f !important;
             text-decoration: underline;
         }
-        #footer .footer-text p,
-        #footer .footer-text span {
+        .site-footer .sf-bottom {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 6px 24px;
+            margin-top: 44px;
+            padding-top: 20px;
+            border-top: 1px solid #d2d2d7;
             font-family: var(--font);
             font-size: 12px;
-            line-height: 1.5;
-            color: var(--grey) !important;
-        }
-        /* ===== Social-Media-Symbole im Footer ===== */
-        #footer .footer-social {
-            margin: 0 0 12px;
-        }
-        #footer .footer-social a {
-            display: inline-block;
-            font-size: 20px;
-            line-height: 1;
-            margin-right: 16px;
-        }
-        #footer .footer-social a:hover,
-        #footer .footer-social a:focus {
-            text-decoration: none;
+            color: #86868b;
         }
     </style>
 
@@ -632,43 +697,37 @@
     </main>
 
     <!-- footer section starts -->
-    <footer id="footer" class="footer">
+    <footer id="footer" class="site-footer">
         <div class="container">
-            <div class="row">
-                <div class="footer-wrapper clearfix page">
-                    <div class="col-md-6 footer-left">
-                        <div class="row">
-                            <div class="col-xs-6">
-                                <div class="footer-link footer-link-1">
-                                    <h4>Für Betreiber</h4>
-                                    <ul>
-                                        <li><a href="kontakt.html">Automat anfragen</a></li>
-                                        <li><a href="about.html">Über LateHub</a></li>
-                                        <li><a href="kontakt.html">Standort anbieten</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-xs-6">
-                                <div class="footer-link footer-link-2">
-                                    <h4>Rechtliches</h4>
-                                    <ul>
-                                        <li><a href="impressum.html">Impressum</a></li>
-                                        <li><a href="datenschutz.html">Datenschutz</a></li>
-                                        <li><a href="kontakt.html">Kontakt</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-5 col-md-offset-1 footer-text">
-                        <p>LateHub – Verkaufsautomaten mit EC-Zahlung und Altersverifikation für Clubs, Bars, Hotels und Gastronomie. Individuelles Sortiment, ohne Aufwand für Ihr Team.</p>
-                        <div class="footer-social">
-                            <a href="https://www.instagram.com/latehub.de/" target="_blank" rel="noopener" aria-label="LateHub auf Instagram" title="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a>
-                            <a href="https://www.linkedin.com/company/latehub/" target="_blank" rel="noopener" aria-label="LateHub auf LinkedIn" title="LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-                        </div>
-                        <span>&copy; 2026 LateHub</span>
+            <div class="sf-top">
+                <div class="sf-brand">
+                    <a class="sf-name" href="index.html">LateHub</a>
+                    <p>Verkaufsautomaten mit EC-Zahlung und Altersverifikation für Clubs, Bars, Hotels und Gastronomie in Köln.</p>
+                    <div class="sf-social">
+                        <a href="https://www.instagram.com/latehub.de/" target="_blank" rel="noopener" aria-label="LateHub auf Instagram" title="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.linkedin.com/company/latehub/" target="_blank" rel="noopener" aria-label="LateHub auf LinkedIn" title="LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
                     </div>
                 </div>
+                <nav class="sf-col" aria-label="Für Locations">
+                    <h4>Für Locations</h4>
+                    <ul>
+                        <li><a href="kontakt.html">Automat anfragen</a></li>
+                        <li><a href="about.html">Über LateHub</a></li>
+                        <li><a href="https://wa.me/4915906125600?text=Hallo%20LateHub%2C%20ich%20interessiere%20mich%20f%C3%BCr%20einen%20Automaten." target="_blank" rel="noopener">WhatsApp</a></li>
+                        <li><a href="mailto:kontakt@latehub.de">E-Mail</a></li>
+                    </ul>
+                </nav>
+                <nav class="sf-col" aria-label="Rechtliches">
+                    <h4>Rechtliches</h4>
+                    <ul>
+                        <li><a href="impressum.html">Impressum</a></li>
+                        <li><a href="datenschutz.html">Datenschutz</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="sf-bottom">
+                <span>&copy; 2026 LateHub</span>
+                <span>Köln, Deutschland</span>
             </div>
         </div>
     </footer>
